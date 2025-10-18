@@ -1,0 +1,63 @@
+body {
+    background-color: white;
+    color: #333;
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    color: #007BFF; /* Sky blue color for headings */
+}
+
+.container {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+.chat-room {
+    border: 1px solid #007BFF; /* Sky blue border for chat room */
+    border-radius: 8px;
+    padding: 10px;
+    background-color: #f0f8ff; /* Light sky blue background */
+}
+
+.message-input {
+    display: flex;
+    margin-top: 10px;
+}
+
+.message-input input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #007BFF; /* Sky blue border for input */
+    border-radius: 4px;
+}
+
+.message-input button {
+    padding: 10px;
+    background-color: #007BFF; /* Sky blue button */
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+.message-input button:hover {
+    background-color: #0056b3; /* Darker blue on hover */
+}
+
+.message-list {
+    list-style-type: none;
+    padding: 0;
+}
+
+.message-item {
+    padding: 10px;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+.language-selector {
+    margin-top: 10px;
+}

@@ -1,0 +1,27 @@
+:root {
+    --primary-color: #87CEEB; /* Sky blue */
+    --secondary-color: #FFFFFF; /* White */
+    --text-color: #000000; /* Black for text */
+    --border-color: #B0C4DE; /* Light steel blue for borders */
+}
+
+body {
+    background-color: var(--secondary-color);
+    color: var(--text-color);
+    font-family: Arial, sans-serif;
+}
+
+.header, .footer {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+}
+
+.button {
+    background-color: var(--primary-color);
+    color: var(--secondary-color);
+    border: 1px solid var(--border-color);
+}
+
+.button:hover {
+    background-color: var(--border-color);
+}
